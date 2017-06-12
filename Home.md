@@ -9,6 +9,7 @@ A new fieldset will appear on the page and it will contain all the custom fields
 
 ## Sections
 Accessing sections for different page content can be found while visiting the pages while logged in. This is done by clicking the Customize Theme button at the top of the page.
+
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--customize.png?2277478557629774038)
 
 This will present you with a sidebar of all the different editable section content blocks.
