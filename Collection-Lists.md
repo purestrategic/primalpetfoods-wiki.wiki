@@ -1,0 +1,20 @@
+## Creating Dynamic Collection Groups
+Create/Modify a [collection](https://primalpetfood.myshopify.com/admin/collections)
+1. Based on filters established during product creation, create conditional logic to filter products into categories.
+2. Manually drag & drop sort products for display.
+![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--collection.jpg?2872254457115351952)
+
+***
+
+## Creating Dynamic Collection Page
+Create a new page or modify existing.
+1. Make sure the page.collection.list template is selected.
+2. Enter content for the upper part of the page.
+![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--collection-list.jpg?2872254457115351952)
+
+***
+
+## Creating Dynamic Collection Navigation
+Tie it all together with a collection list link. Create or modify a [nav menu](https://primalpetfood.myshopify.com/admin/links)
+1. Ensure that the Handle of the menu matches the handle of the page you created. View page to get the handle. "/page/xxxx" xxxx = handle
+2. Add links to the collections created above. The collection name will become the section title.
