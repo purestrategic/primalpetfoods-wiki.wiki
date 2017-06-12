@@ -7,6 +7,10 @@ A new fieldset will appear on the page and it will contain all the custom fields
 
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--custom-field-example.png?1411894138878716028)
 
+Make sure after entering content you press ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--save-custom.png?17729660013124336958) this will save the content. 
+
+Unfortunately pressing ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--save.png?13488056638794924469) will not save the content.
+
 ## Sections
 Accessing sections for different page content can be found while visiting the pages while logged in. This is done by clicking the Customize Theme button at the top of the page.
 
