@@ -4,6 +4,7 @@ In order to manage some custom content on the site, it is necessary to download 
 Any time **CFs** (custom fields) is mentioned you should launch the Custom Fields extension ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--custom-field-icon.png?1411894138878716028) to make them visible to edit.
 
 A new fieldset will appear on the page and it will contain all the custom fields available to edit.
+
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--custom-field-example.png?1411894138878716028)
 
 ## Sections
