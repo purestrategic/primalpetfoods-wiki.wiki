@@ -13,6 +13,8 @@ Unfortunately pressing **SAVE** at the top of the page, will not save the conten
 
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--save.png?13488056638794924469)
 
+***
+
 ## Sections
 Accessing sections for different page content can be found while visiting the pages while logged in. This is done by clicking the Customize Theme button at the top of the page.
 
