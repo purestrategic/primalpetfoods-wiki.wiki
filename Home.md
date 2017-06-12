@@ -1,1 +1,1 @@
-Welcome to the primalpetfoods-wiki wiki!
+Welcome to the Primal Pet Foods wiki
