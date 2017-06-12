@@ -7,3 +7,5 @@ Load CFs and proceed to enter the Title, body content and product type & vendor
 Continue to load product photography and SEO info.
 
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--product-fields.jpg?14281497191568766028)
+
+Save and View page to make sure everything looks ok.
