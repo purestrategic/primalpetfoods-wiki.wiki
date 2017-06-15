@@ -1,4 +1,4 @@
-## Creating Dynamic Collection Groups
+## Creating Dynamic Collection Groups (optional collection method)
 Create/Modify a [collection](https://primalpetfood.myshopify.com/admin/collections)
 1. Based on filters established during product creation, create conditional logic to filter products into categories.
 2. Manually drag & drop sort products for display.
