@@ -7,9 +7,9 @@ Create/Modify a [collection](https://primalpetfood.myshopify.com/admin/collectio
 
 ***
 
-## Creating Dynamic Collection Page
+## Creating Dynamic Multiple Collection Listing Page
 Create a new page or modify existing.
-1. Make sure the page.collection.list template is selected.
+1. Make sure the page.collection.multi template is selected.
 2. Enter content for the upper part of the page.
 
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-multi.jpeg?16543860525214648798)
