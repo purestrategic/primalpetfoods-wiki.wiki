@@ -16,7 +16,7 @@ Create a new page.
 2. Make sure the page.collection.species template is selected.
 3. Load CF and add Alternate Page title, this allows the page title to be different that the actual page handle.
 
-![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-multi.jpeg?16543860525214648798)
+![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-species.jpg?8999856677459099548)
 
 ***
 
