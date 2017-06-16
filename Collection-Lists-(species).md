@@ -1,7 +1,8 @@
 ## Creating Species Collection
 Create/Modify a [collection](https://primalpetfood.myshopify.com/admin/collections)
 1. Based on filters established during product creation, create conditional logic to filter products into categories.
-2. Manually drag & drop sort products for display.
+2. Choose collection.protein template
+3. Manually drag & drop sort products for display.
 
 **Note:** That the image that will be displayed on the collection page is the first product.
 
