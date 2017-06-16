@@ -12,7 +12,7 @@ Create a new page or modify existing.
 1. Make sure the page.collection.list template is selected.
 2. Enter content for the upper part of the page.
 
-![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--collection-list.jpg?2872254457115351952)
+![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-multi.jpeg?16543860525214648798)
 
 ***
 
