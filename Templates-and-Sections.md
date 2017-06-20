@@ -1,5 +1,8 @@
 # Templates
-There are many speciality templates for key pages of the site.
+There are many speciality templates for key pages of the site. You can change a pages template by selecting it via the Templates Metafield.
+
+![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-template-meta.png?11611872190272621440)
+
 ### Pages:
 * About Us
 * Benefits
@@ -20,7 +23,7 @@ There are many speciality templates for key pages of the site.
 * Collection by Protein
 
 # Sections
-Sections allow customizations to the layouts and content through the Shopify Theme Customizations. See Getting Started about being logged into the Shopify admin to access Sections. Page templates have special sections that give the site it's unique look. 
+Sections allow customizations to the layouts and content through the Shopify Theme Customizations. See [Getting Started](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Getting-Started) about being logged into the Shopify admin to access Sections. Page templates have special sections that give the site it's unique look. 
 
 _Sections_ contain _Blocks_ which are small components that reside inside of a section. Blocks can be repeated, rearranged and deleted at will. Occasionally there are limits to how many Blocks that can be added. This is to ensure that the layout will not break and to keep the site performant.
 
