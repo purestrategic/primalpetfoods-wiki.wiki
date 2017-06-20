@@ -21,3 +21,5 @@ Accessing sections for different page content can be found while visiting the pa
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--customize.png?2277478557629774038)
 
 This will present you with a sidebar of all the different editable section content blocks.
+
+Read more about sections in the [Templates and Sections](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Templates-and-Sections) page
