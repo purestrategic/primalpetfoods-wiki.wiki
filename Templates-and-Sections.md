@@ -30,7 +30,7 @@ Sections allow customizations to the layouts and content through the Shopify The
 
 _Sections_ contain _Blocks_ which are small components that reside inside of a section. Blocks can be repeated, rearranged and deleted at will. Occasionally there are limits to how many Blocks that can be added. This is to ensure that the layout will not break and to keep the site performant.
 
-![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-section-b?3803608824996477934)1. 
+![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-section-b.jpg?3274970623085008552)1. 
 Expanded section reveals its contents.
 1. Settings which affect things such as titles, colors, teasers, etc.
 2. Block content
