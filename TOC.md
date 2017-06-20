@@ -1,4 +1,3 @@
-# TOC:
 ## Getting Started:
 Please review [Getting Started](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Getting-Started) to run some initial setup tasks to help facilitate content management.
 
