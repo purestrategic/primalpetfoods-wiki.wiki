@@ -1,7 +1,7 @@
 ## Getting Started:
 Please review [Getting Started](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Getting-Started) to run some initial setup tasks to help facilitate content management.
 
-## Templates and Sections
+## Templates and Sections:
 How to [manage](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Templates-and-Sections) speciality page templates and their associated Shopify Sections.
 
 
