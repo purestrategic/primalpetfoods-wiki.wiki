@@ -33,3 +33,8 @@ How to [add/modify](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Co
 This template will not be used currently but is setup if multiple protein collections want to be built.
 
 How to [add/modify](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Collection-Lists-(multi))
+
+
+### Blog Posts
+Addition hero image cropping parameters have been added. To [modify (https://github.com/purestrategic/primalpetfoods-wiki/wiki/Blogs)
+
