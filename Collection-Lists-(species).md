@@ -14,7 +14,7 @@ Create/Modify a [collection](https://primalpetfood.myshopify.com/admin/collectio
 Create a new page.
 1. Add Page Title. Important to know that the species info needs to be part of the title else, the _cat & dog_ icon will show.
 2. Make sure the page.collection.species template is selected.
-3. Load CF and add Alternate Page title, this allows the page title to be different that the actual page handle.
+3. Load CF ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki--custom-field-icon.png?1411894138878716028) and add Alternate Page title, this allows the page title to be different that the actual page handle.
 
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-species.jpg?8999856677459099548)
 
