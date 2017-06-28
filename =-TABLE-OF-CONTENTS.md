@@ -36,5 +36,6 @@ How to [add/modify](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Co
 
 
 ### Blog Posts
-Addition hero image cropping parameters have been added. To [modify] (https://github.com/purestrategic/primalpetfoods-wiki/wiki/Blogs)
+Addition hero image cropping parameters have been added. 
+To [modify](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Blogs)
 
