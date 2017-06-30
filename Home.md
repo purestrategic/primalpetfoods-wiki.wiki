@@ -39,3 +39,5 @@ How to [add/modify](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Co
 Addition hero image cropping parameters have been added. 
 To [modify](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Blogs)
 
+### Coming Soon 
+The store can go into a coming soon mode. [See here.](https://github.com/purestrategic/primalpetfoods-wiki/wiki/Coming-Soon)
