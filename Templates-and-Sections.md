@@ -4,20 +4,28 @@ There are many speciality templates for key pages of the site. You can change a 
 ![](https://cdn.shopify.com/s/files/1/1788/4235/files/wiki-template-meta.png?11611872190272621440)
 
 ### Pages:
+* 404
 * About Us
 * Benefits
+* Benefits Guide
 * Choose Species
 * Collection - Species
 * Collection - Multi
+* Coming Soon (store placeholder)
 * Contact
 * FAQ
+* Feeding Instruction
 * Feeding Calculator
 * Handling
 * Jobs
 * Our Story
+* Quality
+* Safety
+* Starter
 * Store Locator
 * Testimonials
 * Transitioning
+* Vet/Store Locator
 
 ### Collections:
 * Collection by Protein
